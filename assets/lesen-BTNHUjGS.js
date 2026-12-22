@@ -1,1 +1,0 @@
-import{M as e}from"./index-tR1KaTw8.js";async function t(t){return e(await t.text())}export{t as liesDatei};

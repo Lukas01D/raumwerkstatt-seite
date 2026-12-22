@@ -1,1 +1,0 @@
-import{w as e}from"./index-tR1KaTw8.js";var t=e();function n({className:e}){return t.jsx(`div`,{className:e,style:{display:`grid`,placeItems:`center`,height:`100%`,background:`#e8eae5`},children:t.jsx(`p`,{className:`leise`,children:`Die 3D-Ansicht entsteht gerade.`})})}export{n as default};

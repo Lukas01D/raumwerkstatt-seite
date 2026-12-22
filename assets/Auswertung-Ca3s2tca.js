@@ -1,1 +1,0 @@
-import{D as e,w as t}from"./index-tR1KaTw8.js";var n=t();function r(){return n.jsxs(`main`,{style:{padding:24,display:`grid`,gap:16},children:[n.jsx(`h1`,{children:`Auswertung`}),n.jsx(`p`,{children:`Diese Seite entsteht gerade.`}),n.jsx(`p`,{children:n.jsx(`a`,{href:e(`start`),children:`Zur Startseite`})})]})}export{r as default};
