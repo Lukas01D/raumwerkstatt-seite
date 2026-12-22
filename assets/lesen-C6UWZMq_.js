@@ -1,0 +1,1 @@
+import{s as e}from"./index-Duaiy7Gz.js";async function t(t){return e(await t.text())}export{t as liesDatei};

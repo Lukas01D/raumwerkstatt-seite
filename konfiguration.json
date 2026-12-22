@@ -1,0 +1,142 @@
+{
+ "format": "raumwerkstatt.konfiguration",
+ "version": 1,
+ "id": "vorschau",
+ "name": "Vorschau zum Ausprobieren",
+ "titel": "Euer Lehr- und Lernraum",
+ "veranstaltung": "Lehr- und Lernräume an der UPB neu denken",
+ "datum": null,
+ "raum": {
+  "modus": "frei",
+  "vorlagen": [
+   "beispiel-seminarraum",
+   "raum-klein",
+   "raum-lang",
+   "raum-quadrat",
+   "raum-gross",
+   "beispiel-l-raum",
+   "raum-schraeg",
+   "raum-offen"
+  ],
+  "feste_teile_entfernbar": true,
+  "oberflaechen_aendern": true
+ },
+ "katalog": {
+  "kategorien_aus": [],
+  "objekte_aus": [],
+  "startauswahl": [
+   "tisch-klapp",
+   "tisch-trapez",
+   "tisch-rund",
+   "tisch-hoehe",
+   "stuhl-stapel",
+   "stuhl-rollen",
+   "stuhl-tablar",
+   "hocker",
+   "sitzball",
+   "sitzstufen",
+   "stehtisch-rund",
+   "stehtisch-lang",
+   "walkingpad",
+   "schaukel",
+   "matte",
+   "sitzsack",
+   "sofaecke",
+   "lernsessel",
+   "liege",
+   "nische",
+   "whiteboard-mobil",
+   "schreibwand",
+   "display-mobil",
+   "stromsaeule",
+   "raumteiler",
+   "vorhang",
+   "stehleuchte",
+   "teppich",
+   "pflanze",
+   "moebelparkplatz"
+  ],
+  "eigene_objekte": true,
+  "groesse_aendern": true,
+  "materialien_aendern": true,
+  "fertige_gruppen": true,
+  "max_objekte": 150
+ },
+ "zonen": {
+  "aktiv": true,
+  "begruendung": "freiwillig"
+ },
+ "szenen": {
+  "aktiv": true,
+  "liste": [
+   {
+    "id": "lehre",
+    "name": "Im Seminar"
+   },
+   {
+    "id": "frei",
+    "name": "Außerhalb der Lehre"
+   }
+  ]
+ },
+ "hinweise": {
+  "fluchtweg": "am_schluss",
+  "barrierefreiheit": "am_schluss",
+  "flaeche": "am_schluss",
+  "kosten": "aus"
+ },
+ "fragen": [
+  {
+   "id": "situation",
+   "text": "Für welche Lernsituation ist euer Raum gemacht?",
+   "pflicht": false,
+   "max_zeichen": 400
+  },
+  {
+   "id": "idee",
+   "text": "Was ist die wichtigste Idee in eurem Raum, und warum?",
+   "pflicht": false,
+   "max_zeichen": 400
+  },
+  {
+   "id": "ausserhalb",
+   "text": "Was passiert hier, wenn gerade kein Seminar ist?",
+   "pflicht": false,
+   "max_zeichen": 400
+  }
+ ],
+ "prioritaeten": {
+  "aktiv": true,
+  "anzahl": 3,
+  "frage": "Welche drei Dinge dürfen auf keinen Fall fehlen?",
+  "begruendung": true
+ },
+ "gruppencode": {
+  "frage": "Welche Nummer steht auf eurer Karte?",
+  "beispiel": "07"
+ },
+ "einwilligung": {
+  "modus": "mit_abgabe",
+  "text": "Abgeben ist freiwillig. Wenn ihr abgebt, dürfen Bilder und Texte eures Entwurfs ohne Namen für das Projekt ausgewertet und in Bericht, Vortrag und Dokumentation gezeigt werden."
+ },
+ "abgabe": {
+  "wege": [
+   "mail"
+  ],
+  "mail_an": null,
+  "mail_betreff": "Raumentwurf Gruppe {gruppe}",
+  "mail_text": "Hallo,\n\nim Anhang ist der Raumentwurf von Gruppe {gruppe}: {titel}.\n",
+  "upload_url": null,
+  "upload_text": "Datei in den Ordner der Veranstaltung laden",
+  "bild": true,
+  "daten": true
+ },
+ "ansicht_3d": {
+  "aktiv": true,
+  "rundgang": true
+ },
+ "zeit": {
+  "anzeigen": false,
+  "minuten": 25
+ }
+}

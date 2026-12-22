@@ -1,0 +1,877 @@
+{
+ "format": "raumwerkstatt.raeume",
+ "version": 1,
+ "einheit": "cm",
+ "koordinaten": "Ursprung oben links im Grundriss, x nach rechts, y nach unten, Drehung in Grad im Uhrzeigersinn. ecken_cm läuft im Uhrzeigersinn. Wand i geht von Ecke i zu Ecke i+1, abstand_cm zählt ab Ecke i. x und y eines Objekts sind sein Mittelpunkt.",
+ "raeume": [
+  {
+   "id": "beispiel-seminarraum",
+   "name": "Klassischer Seminarraum, 11 × 7,5 m",
+   "platzhalter": true,
+   "hoehe_cm": 300,
+   "ecken_cm": [
+    [
+     0,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1100,
+     750
+    ],
+    [
+     0,
+     750
+    ]
+   ],
+   "personen_soll": 25,
+   "oeffnungen": [
+    {
+     "id": "tuer-1",
+     "typ": "tuer",
+     "wand": 3,
+     "abstand_cm": 60,
+     "breite_cm": 100,
+     "hoehe_cm": 210,
+     "oeffnet": "aussen",
+     "anschlag": "links",
+     "fluchtweg": true
+    },
+    {
+     "id": "fenster-1",
+     "typ": "fenster",
+     "wand": 1,
+     "abstand_cm": 50,
+     "breite_cm": 200,
+     "hoehe_cm": 150,
+     "bruestung_cm": 90
+    },
+    {
+     "id": "fenster-2",
+     "typ": "fenster",
+     "wand": 1,
+     "abstand_cm": 275,
+     "breite_cm": 200,
+     "hoehe_cm": 150,
+     "bruestung_cm": 90
+    },
+    {
+     "id": "fenster-3",
+     "typ": "fenster",
+     "wand": 1,
+     "abstand_cm": 500,
+     "breite_cm": 200,
+     "hoehe_cm": 150,
+     "bruestung_cm": 90
+    }
+   ],
+   "festes": [
+    {
+     "id": "tafel-1",
+     "typ": "tafel",
+     "wand": 0,
+     "abstand_cm": 350,
+     "breite_cm": 400,
+     "tiefe_cm": 15,
+     "hoehe_cm": 120,
+     "uk_cm": 90,
+     "entfernbar": true
+    },
+    {
+     "id": "heizung-1",
+     "typ": "heizung",
+     "wand": 1,
+     "abstand_cm": 50,
+     "breite_cm": 650,
+     "tiefe_cm": 12,
+     "hoehe_cm": 60,
+     "uk_cm": 10,
+     "entfernbar": false
+    },
+    {
+     "id": "beamer-1",
+     "typ": "beamer",
+     "x": 550,
+     "y": 300,
+     "entfernbar": true
+    },
+    {
+     "id": "steckdose-1",
+     "typ": "steckdose",
+     "wand": 0,
+     "abstand_cm": 120
+    },
+    {
+     "id": "steckdose-2",
+     "typ": "steckdose",
+     "wand": 0,
+     "abstand_cm": 980
+    },
+    {
+     "id": "steckdose-3",
+     "typ": "steckdose",
+     "wand": 2,
+     "abstand_cm": 300
+    },
+    {
+     "id": "steckdose-4",
+     "typ": "steckdose",
+     "wand": 2,
+     "abstand_cm": 800
+    },
+    {
+     "id": "lichtschalter-1",
+     "typ": "lichtschalter",
+     "wand": 3,
+     "abstand_cm": 175
+    }
+   ],
+   "oberflaechen": {
+    "boden": "linoleum-grau",
+    "waende": "weiss"
+   }
+  },
+  {
+   "id": "raum-klein",
+   "name": "Kleiner Gruppenraum, 6,2 × 5 m",
+   "platzhalter": true,
+   "hoehe_cm": 280,
+   "ecken_cm": [
+    [
+     0,
+     0
+    ],
+    [
+     620,
+     0
+    ],
+    [
+     620,
+     500
+    ],
+    [
+     0,
+     500
+    ]
+   ],
+   "personen_soll": 12,
+   "oeffnungen": [
+    {
+     "id": "tuer-1",
+     "typ": "tuer",
+     "wand": 2,
+     "abstand_cm": 60,
+     "breite_cm": 100,
+     "hoehe_cm": 210,
+     "oeffnet": "aussen",
+     "anschlag": "links",
+     "fluchtweg": true
+    },
+    {
+     "id": "fenster-1",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 60,
+     "breite_cm": 220,
+     "hoehe_cm": 150,
+     "bruestung_cm": 90
+    },
+    {
+     "id": "fenster-2",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 340,
+     "breite_cm": 220,
+     "hoehe_cm": 150,
+     "bruestung_cm": 90
+    }
+   ],
+   "festes": [
+    {
+     "id": "steckdose-1",
+     "typ": "steckdose",
+     "wand": 3,
+     "abstand_cm": 250
+    },
+    {
+     "id": "steckdose-2",
+     "typ": "steckdose",
+     "wand": 1,
+     "abstand_cm": 250
+    }
+   ],
+   "oberflaechen": {
+    "boden": "nadelvlies",
+    "waende": "weiss"
+   }
+  },
+  {
+   "id": "raum-lang",
+   "name": "Langer, schmaler Seminarraum, 14,5 × 6 m",
+   "platzhalter": true,
+   "hoehe_cm": 300,
+   "ecken_cm": [
+    [
+     0,
+     0
+    ],
+    [
+     1450,
+     0
+    ],
+    [
+     1450,
+     600
+    ],
+    [
+     0,
+     600
+    ]
+   ],
+   "personen_soll": 35,
+   "oeffnungen": [
+    {
+     "id": "tuer-1",
+     "typ": "tuer",
+     "wand": 2,
+     "abstand_cm": 1250,
+     "breite_cm": 100,
+     "hoehe_cm": 210,
+     "oeffnet": "aussen",
+     "anschlag": "links",
+     "fluchtweg": true
+    },
+    {
+     "id": "tuer-2",
+     "typ": "tuer",
+     "wand": 2,
+     "abstand_cm": 80,
+     "breite_cm": 100,
+     "hoehe_cm": 210,
+     "oeffnet": "aussen",
+     "anschlag": "links",
+     "fluchtweg": true
+    },
+    {
+     "id": "fenster-1",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 60,
+     "breite_cm": 220,
+     "hoehe_cm": 150,
+     "bruestung_cm": 90
+    },
+    {
+     "id": "fenster-2",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 335,
+     "breite_cm": 220,
+     "hoehe_cm": 150,
+     "bruestung_cm": 90
+    },
+    {
+     "id": "fenster-3",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 610,
+     "breite_cm": 220,
+     "hoehe_cm": 150,
+     "bruestung_cm": 90
+    },
+    {
+     "id": "fenster-4",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 885,
+     "breite_cm": 220,
+     "hoehe_cm": 150,
+     "bruestung_cm": 90
+    },
+    {
+     "id": "fenster-5",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 1160,
+     "breite_cm": 220,
+     "hoehe_cm": 150,
+     "bruestung_cm": 90
+    }
+   ],
+   "festes": [
+    {
+     "id": "tafel-1",
+     "typ": "tafel",
+     "wand": 3,
+     "abstand_cm": 150,
+     "breite_cm": 300,
+     "tiefe_cm": 15,
+     "hoehe_cm": 120,
+     "uk_cm": 90,
+     "entfernbar": true
+    },
+    {
+     "id": "steckdose-1",
+     "typ": "steckdose",
+     "wand": 2,
+     "abstand_cm": 400
+    },
+    {
+     "id": "steckdose-2",
+     "typ": "steckdose",
+     "wand": 2,
+     "abstand_cm": 800
+    },
+    {
+     "id": "steckdose-3",
+     "typ": "steckdose",
+     "wand": 1,
+     "abstand_cm": 300
+    }
+   ],
+   "oberflaechen": {
+    "boden": "linoleum-gruen",
+    "waende": "weiss"
+   }
+  },
+  {
+   "id": "raum-quadrat",
+   "name": "Quadratischer Eckraum mit viel Licht, 9 × 9 m",
+   "platzhalter": true,
+   "hoehe_cm": 320,
+   "ecken_cm": [
+    [
+     0,
+     0
+    ],
+    [
+     900,
+     0
+    ],
+    [
+     900,
+     900
+    ],
+    [
+     0,
+     900
+    ]
+   ],
+   "personen_soll": 30,
+   "oeffnungen": [
+    {
+     "id": "tuer-1",
+     "typ": "tuer",
+     "wand": 3,
+     "abstand_cm": 80,
+     "breite_cm": 100,
+     "hoehe_cm": 210,
+     "oeffnet": "aussen",
+     "anschlag": "links",
+     "fluchtweg": true
+    },
+    {
+     "id": "fenster-1",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 80,
+     "breite_cm": 340,
+     "hoehe_cm": 200,
+     "bruestung_cm": 60
+    },
+    {
+     "id": "fenster-2",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 480,
+     "breite_cm": 340,
+     "hoehe_cm": 200,
+     "bruestung_cm": 60
+    },
+    {
+     "id": "fenster-3",
+     "typ": "fenster",
+     "wand": 1,
+     "abstand_cm": 80,
+     "breite_cm": 340,
+     "hoehe_cm": 200,
+     "bruestung_cm": 60
+    },
+    {
+     "id": "fenster-4",
+     "typ": "fenster",
+     "wand": 1,
+     "abstand_cm": 480,
+     "breite_cm": 340,
+     "hoehe_cm": 200,
+     "bruestung_cm": 60
+    }
+   ],
+   "festes": [
+    {
+     "id": "steckdose-1",
+     "typ": "steckdose",
+     "wand": 2,
+     "abstand_cm": 300
+    },
+    {
+     "id": "steckdose-2",
+     "typ": "steckdose",
+     "wand": 3,
+     "abstand_cm": 600
+    }
+   ],
+   "oberflaechen": {
+    "boden": "eiche-parkett",
+    "waende": "weiss"
+   }
+  },
+  {
+   "id": "raum-gross",
+   "name": "Großer Seminarraum mit zwei Stützen, 16 × 10 m",
+   "platzhalter": true,
+   "hoehe_cm": 340,
+   "ecken_cm": [
+    [
+     0,
+     0
+    ],
+    [
+     1600,
+     0
+    ],
+    [
+     1600,
+     1000
+    ],
+    [
+     0,
+     1000
+    ]
+   ],
+   "personen_soll": 60,
+   "oeffnungen": [
+    {
+     "id": "tuer-1",
+     "typ": "tuer",
+     "wand": 2,
+     "abstand_cm": 100,
+     "breite_cm": 120,
+     "hoehe_cm": 210,
+     "oeffnet": "aussen",
+     "anschlag": "links",
+     "fluchtweg": true
+    },
+    {
+     "id": "tuer-2",
+     "typ": "tuer",
+     "wand": 2,
+     "abstand_cm": 1380,
+     "breite_cm": 120,
+     "hoehe_cm": 210,
+     "oeffnet": "aussen",
+     "anschlag": "links",
+     "fluchtweg": true
+    },
+    {
+     "id": "fenster-1",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 100,
+     "breite_cm": 300,
+     "hoehe_cm": 180,
+     "bruestung_cm": 80
+    },
+    {
+     "id": "fenster-2",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 470,
+     "breite_cm": 300,
+     "hoehe_cm": 180,
+     "bruestung_cm": 80
+    },
+    {
+     "id": "fenster-3",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 840,
+     "breite_cm": 300,
+     "hoehe_cm": 180,
+     "bruestung_cm": 80
+    },
+    {
+     "id": "fenster-4",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 1210,
+     "breite_cm": 300,
+     "hoehe_cm": 180,
+     "bruestung_cm": 80
+    }
+   ],
+   "festes": [
+    {
+     "id": "stuetze-1",
+     "typ": "stuetze",
+     "x": 550,
+     "y": 500,
+     "breite_cm": 40,
+     "tiefe_cm": 40,
+     "entfernbar": false
+    },
+    {
+     "id": "stuetze-2",
+     "typ": "stuetze",
+     "x": 1050,
+     "y": 500,
+     "breite_cm": 40,
+     "tiefe_cm": 40,
+     "entfernbar": false
+    },
+    {
+     "id": "tafel-1",
+     "typ": "tafel",
+     "wand": 3,
+     "abstand_cm": 300,
+     "breite_cm": 400,
+     "tiefe_cm": 15,
+     "hoehe_cm": 120,
+     "uk_cm": 90,
+     "entfernbar": true
+    },
+    {
+     "id": "steckdose-1",
+     "typ": "steckdose",
+     "wand": 0,
+     "abstand_cm": 50
+    },
+    {
+     "id": "steckdose-2",
+     "typ": "steckdose",
+     "wand": 1,
+     "abstand_cm": 500
+    },
+    {
+     "id": "steckdose-3",
+     "typ": "steckdose",
+     "wand": 2,
+     "abstand_cm": 800
+    }
+   ],
+   "oberflaechen": {
+    "boden": "kautschuk",
+    "waende": "weiss"
+   }
+  },
+  {
+   "id": "beispiel-l-raum",
+   "name": "Raum in L-Form mit Stütze, 92 m²",
+   "platzhalter": true,
+   "hoehe_cm": 320,
+   "ecken_cm": [
+    [
+     0,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1200,
+     500
+    ],
+    [
+     800,
+     500
+    ],
+    [
+     800,
+     900
+    ],
+    [
+     0,
+     900
+    ]
+   ],
+   "personen_soll": 30,
+   "oeffnungen": [
+    {
+     "id": "tuer-1",
+     "typ": "tuer",
+     "wand": 5,
+     "abstand_cm": 80,
+     "breite_cm": 100,
+     "hoehe_cm": 210,
+     "oeffnet": "innen",
+     "anschlag": "rechts",
+     "fluchtweg": true
+    },
+    {
+     "id": "tuer-2",
+     "typ": "tuer",
+     "wand": 1,
+     "abstand_cm": 350,
+     "breite_cm": 100,
+     "hoehe_cm": 210,
+     "oeffnet": "aussen",
+     "anschlag": "links",
+     "fluchtweg": true
+    },
+    {
+     "id": "fenster-1",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 100,
+     "breite_cm": 1000,
+     "hoehe_cm": 170,
+     "bruestung_cm": 80
+    }
+   ],
+   "festes": [
+    {
+     "id": "stuetze-1",
+     "typ": "stuetze",
+     "x": 780,
+     "y": 480,
+     "breite_cm": 40,
+     "tiefe_cm": 40,
+     "entfernbar": false
+    },
+    {
+     "id": "steckdose-1",
+     "typ": "steckdose",
+     "wand": 4,
+     "abstand_cm": 300
+    }
+   ],
+   "oberflaechen": {
+    "boden": "teppichfliese",
+    "waende": "warmweiss"
+   }
+  },
+  {
+   "id": "raum-schraeg",
+   "name": "Raum mit schräger Wand, 90 m²",
+   "platzhalter": true,
+   "hoehe_cm": 300,
+   "ecken_cm": [
+    [
+     0,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1200,
+     450
+    ],
+    [
+     850,
+     800
+    ],
+    [
+     0,
+     800
+    ]
+   ],
+   "personen_soll": 28,
+   "oeffnungen": [
+    {
+     "id": "tuer-1",
+     "typ": "tuer",
+     "wand": 4,
+     "abstand_cm": 80,
+     "breite_cm": 100,
+     "hoehe_cm": 210,
+     "oeffnet": "aussen",
+     "anschlag": "links",
+     "fluchtweg": true
+    },
+    {
+     "id": "fenster-1",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 100,
+     "breite_cm": 450,
+     "hoehe_cm": 150,
+     "bruestung_cm": 90
+    },
+    {
+     "id": "fenster-2",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 650,
+     "breite_cm": 450,
+     "hoehe_cm": 150,
+     "bruestung_cm": 90
+    },
+    {
+     "id": "fenster-3",
+     "typ": "fenster",
+     "wand": 2,
+     "abstand_cm": 60,
+     "breite_cm": 360,
+     "hoehe_cm": 220,
+     "bruestung_cm": 20
+    }
+   ],
+   "festes": [
+    {
+     "id": "steckdose-1",
+     "typ": "steckdose",
+     "wand": 1,
+     "abstand_cm": 200
+    },
+    {
+     "id": "steckdose-2",
+     "typ": "steckdose",
+     "wand": 3,
+     "abstand_cm": 400
+    }
+   ],
+   "oberflaechen": {
+    "boden": "linoleum-grau",
+    "waende": "warmweiss"
+   }
+  },
+  {
+   "id": "raum-offen",
+   "name": "Offene Lernlandschaft, 13 × 9 m",
+   "platzhalter": true,
+   "hoehe_cm": 350,
+   "ecken_cm": [
+    [
+     0,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1300,
+     900
+    ],
+    [
+     0,
+     900
+    ]
+   ],
+   "personen_soll": 40,
+   "oeffnungen": [
+    {
+     "id": "durchgang-1",
+     "typ": "durchgang",
+     "wand": 3,
+     "abstand_cm": 300,
+     "breite_cm": 300,
+     "hoehe_cm": 260,
+     "fluchtweg": true
+    },
+    {
+     "id": "tuer-1",
+     "typ": "tuer",
+     "wand": 1,
+     "abstand_cm": 700,
+     "breite_cm": 100,
+     "hoehe_cm": 210,
+     "oeffnet": "aussen",
+     "anschlag": "links",
+     "fluchtweg": true
+    },
+    {
+     "id": "fenster-1",
+     "typ": "fenster",
+     "wand": 0,
+     "abstand_cm": 100,
+     "breite_cm": 1100,
+     "hoehe_cm": 220,
+     "bruestung_cm": 40
+    }
+   ],
+   "festes": [
+    {
+     "id": "stuetze-1",
+     "typ": "stuetze",
+     "x": 650,
+     "y": 450,
+     "breite_cm": 45,
+     "tiefe_cm": 45,
+     "entfernbar": false
+    },
+    {
+     "id": "steckdose-1",
+     "typ": "steckdose",
+     "wand": 2,
+     "abstand_cm": 300
+    },
+    {
+     "id": "steckdose-2",
+     "typ": "steckdose",
+     "wand": 2,
+     "abstand_cm": 900
+    },
+    {
+     "id": "steckdose-3",
+     "typ": "steckdose",
+     "wand": 1,
+     "abstand_cm": 300
+    }
+   ],
+   "oberflaechen": {
+    "boden": "estrich",
+    "waende": "sichtbeton"
+   }
+  },
+  {
+   "id": "pilotraum",
+   "name": "Pilotraum (noch nicht ausgemessen)",
+   "platzhalter": true,
+   "hoehe_cm": 300,
+   "ecken_cm": [
+    [
+     0,
+     0
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1000,
+     700
+    ],
+    [
+     0,
+     700
+    ]
+   ],
+   "personen_soll": 25,
+   "oeffnungen": [
+    {
+     "id": "tuer-1",
+     "typ": "tuer",
+     "wand": 3,
+     "abstand_cm": 60,
+     "breite_cm": 100,
+     "hoehe_cm": 210,
+     "oeffnet": "aussen",
+     "anschlag": "links",
+     "fluchtweg": true
+    }
+   ],
+   "festes": [],
+   "oberflaechen": {
+    "boden": "linoleum-grau",
+    "waende": "weiss"
+   }
+  }
+ ]
+}
