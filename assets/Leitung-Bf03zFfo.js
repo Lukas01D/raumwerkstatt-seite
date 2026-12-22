@@ -1,1 +1,0 @@
-import{i as e,r as t}from"./index-Duaiy7Gz.js";var n=t();function r(){return n.jsxs(`main`,{style:{padding:24,display:`grid`,gap:16},children:[n.jsx(`h1`,{children:`Für die Leitung`}),n.jsx(`p`,{children:`Diese Seite entsteht gerade.`}),n.jsx(`p`,{children:n.jsx(`a`,{href:e(`start`),children:`Zur Startseite`})})]})}export{r as default};
