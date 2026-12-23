@@ -1,0 +1,1 @@
+function e(e=location){return e.origin+e.pathname.replace(/index\.html$/,``)}var t=e=>e.replace(/^https?:\/\//,``).replace(/\/$/,``),n=e=>/^https?:\/\/(localhost|127\.|\[::1\]|0\.0\.0\.0)/.test(e),r=(e,t)=>`${e}${t?`#/?gruppe=${encodeURIComponent(t)}`:``}`;export{n as i,e as n,t as r,r as t};
