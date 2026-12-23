@@ -1,6 +1,6 @@
 {
  "format": "raumwerkstatt.raeume",
- "version": 1,
+ "version": 2,
  "einheit": "cm",
  "koordinaten": "Ursprung oben links im Grundriss, x nach rechts, y nach unten, Drehung in Grad im Uhrzeigersinn. ecken_cm läuft im Uhrzeigersinn. Wand i geht von Ecke i zu Ecke i+1, abstand_cm zählt ab Ecke i. x und y eines Objekts sind sein Mittelpunkt.",
  "raeume": [

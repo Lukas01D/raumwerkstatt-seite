@@ -1,6 +1,6 @@
 {
  "format": "raumwerkstatt.konfiguration",
- "version": 1,
+ "version": 2,
  "id": "vorschau",
  "name": "Vorschau zum Ausprobieren",
  "titel": "Euer Lehr- und Lernraum",
@@ -19,7 +19,9 @@
    "raum-offen"
   ],
   "feste_teile_entfernbar": true,
-  "oberflaechen_aendern": true
+  "oberflaechen_aendern": true,
+  "waende_einzeln": "alles",
+  "farbwelten": true
  },
  "katalog": {
   "kategorien_aus": [],
@@ -133,10 +135,16 @@
  },
  "ansicht_3d": {
   "aktiv": true,
-  "rundgang": true
+  "rundgang": true,
+  "leute": true
  },
  "zeit": {
   "anzeigen": false,
-  "minuten": 25
+  "minuten": 25,
+  "abgabe_minuten": 5
+ },
+ "startseite": {
+  "papierplan": true,
+  "aufgabe": "Richtet den Raum so ein, dass ihr selbst gern darin lernen würdet. Ihr könnt nichts falsch machen."
  }
 }
