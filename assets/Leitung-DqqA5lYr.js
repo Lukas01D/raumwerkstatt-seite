@@ -1,1 +1,0 @@
-import{P as e,R as t}from"./index-lcr19rcq.js";var n=e();function r(){return n.jsxs(`main`,{style:{padding:24,display:`grid`,gap:16},children:[n.jsx(`h1`,{children:`Für die Leitung`}),n.jsx(`p`,{children:`Diese Seite entsteht gerade.`}),n.jsx(`p`,{children:n.jsx(`a`,{href:t(`start`),children:`Zur Startseite`})})]})}export{r as default};
