@@ -82,10 +82,10 @@
   ]
  },
  "hinweise": {
-  "fluchtweg": "am_schluss",
-  "barrierefreiheit": "am_schluss",
-  "flaeche": "am_schluss",
-  "kosten": "aus"
+  "fluchtweg": "live",
+  "barrierefreiheit": "live",
+  "flaeche": "live",
+  "kosten": "live"
  },
  "fragen": [
   {
