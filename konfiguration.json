@@ -136,7 +136,8 @@
  "ansicht_3d": {
   "aktiv": true,
   "rundgang": true,
-  "leute": true
+  "leute": true,
+  "aussicht": "schnee"
  },
  "zeit": {
   "anzeigen": false,
